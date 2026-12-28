@@ -55,7 +55,7 @@
 1. 用 iPhone 的 Safari 打開這一頁，按 **[下載最新版 IPA](https://github.com/deep070204-glitch/AIUsage-Beta/releases/latest/download/AIUsage.ipa)**，再按「下載」。
 2. 下載完成後，檔案 `AIUsage.ipa` 會在「檔案」App 的「下載項目」裡。
 
-如果是從 Facebook 或 Instagram 裡面打開這一頁、按了沒反應，請先選「在 Safari 開啟」。每一版的更新內容在 [Releases](https://github.com/deep070204-glitch/AIUsage-Beta/releases)。
+如果是從 Facebook 或 Instagram 裡面打開這一頁、按了沒反應，請先選「在 Safari 開啟」。
 
 ## 第 3 步：用側載工具安裝 App
 
