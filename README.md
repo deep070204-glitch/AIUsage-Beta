@@ -35,7 +35,7 @@
 
 已經在用 SideStore 的人可以繼續用，不必換。
 
-**詳細安裝步驟：** 到粉專「免電腦安裝側載續簽工具」那篇貼文，留言你要的工具名稱（AltLoad／iLoader X／BariStore），就會收到繁中教學。
+**詳細安裝步驟：** 到粉專[「免電腦安裝側載續簽工具」那篇貼文](https://m.facebook.com/story.php?story_fbid=pfbid02fA47bxGepM28Yw2GpuGM97iw8GYwjwGn97FFwwB7HhCgDtK4XbTwr3LoXKhCiEECl&id=100064335443368)，留言你要的工具名稱（AltLoad／iLoader X／BariStore），就會收到繁中教學。
 
 **小工具要能用，請注意這三點：**
 
