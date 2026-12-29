@@ -25,14 +25,14 @@
 
 ## 第 1 步：選一套側載工具並安裝
 
-這幾套都用你自己的免費 Apple ID 簽名，**依 iOS 版本選一套就好**，不用全部裝。
+AltLoad、iLoader X、BariStore 都用你自己的免費 Apple ID 簽名，**依 iOS 版本選一套就好**，不用全部裝。
 
 | 工具 | iOS 26 | iOS 27 以上 | 特色 |
 |---|---|---|---|
 | AltLoad | 可以，第一次配對要電腦 | 可以，不用電腦 | 安裝管道多，搭配 WireGuard |
 | iLoader X | 可以，第一次配對要電腦 | 可以，不用電腦 | VPN 選擇多：Clash Mi／WireGuard，也能用 Node.js Lab |
 | BariStore | 不支援 | 可以，不用電腦 | 本身不占 3 個側載名額，搭配 a-Shell mini + Clash Mi |
-| Seal | 可以，第一次可能要電腦 | 可以，不用電腦 | 桌面小工具能不能正常顯示，請自行測試 |
+| Seal | 請看它自己的說明 | 請看它自己的說明 | 桌面小工具能不能正常顯示，請自行測試 |
 
 已經在用 SideStore 的人可以繼續用，不必換。
 
