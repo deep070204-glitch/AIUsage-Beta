@@ -25,13 +25,14 @@
 
 ## 第 1 步：選一套側載工具並安裝
 
-三套都用你自己的免費 Apple ID 簽名，**依 iOS 版本選一套就好**，不用全部裝。
+這幾套都用你自己的免費 Apple ID 簽名，**依 iOS 版本選一套就好**，不用全部裝。
 
 | 工具 | iOS 26 | iOS 27 以上 | 特色 |
 |---|---|---|---|
 | AltLoad | 可以，第一次配對要電腦 | 可以，不用電腦 | 安裝管道多，搭配 WireGuard |
 | iLoader X | 可以，第一次配對要電腦 | 可以，不用電腦 | VPN 選擇多：Clash Mi／WireGuard，也能用 Node.js Lab |
 | BariStore | 不支援 | 可以，不用電腦 | 本身不占 3 個側載名額，搭配 a-Shell mini + Clash Mi |
+| Seal | 可以，第一次可能要電腦 | 可以，不用電腦 | 桌面小工具能不能正常顯示，請自行測試 |
 
 已經在用 SideStore 的人可以繼續用，不必換。
 
@@ -47,7 +48,7 @@
 
 免費 Apple ID 的限制，先知道比較不會嚇到：
 
-- 用免費 Apple ID 安裝的 App **每 7 天要續簽一次**。三套工具都能自動續簽，設定方式看各工具的教學；到期前記得確認有續簽成功。
+- 用免費 Apple ID 安裝的 App **每 7 天要續簽一次**。AltLoad、iLoader X、BariStore 都能自動續簽，設定方式看各工具的教學；Seal 請看它自己的說明；到期前記得確認有續簽成功。
 - 同時只能啟用 **3 個** 自行安裝的 App。AltLoad、iLoader X、SideStore 本身各占 1 個，BariStore 不占。本 App 附有桌面小工具，會多用掉一個 App ID，如果出現數量上限的錯誤，先停用其他側載的 App。
 
 ## 第 2 步：到粉專領取 IPA
@@ -134,7 +135,7 @@
 可以直接複製這段一起貼上：
 
 ```text
-我在 iPhone 用（AltLoad／iLoader X／BariStore／SideStore，填你用的）側載 App，遇到截圖裡的錯誤。
+我在 iPhone 用（AltLoad／iLoader X／BariStore／Seal／SideStore，填你用的）側載 App，遇到截圖裡的錯誤。
 我的 iPhone 型號：（填）
 iOS 版本：（填，到 設定 > 一般 > 關於本機 查看）
 側載工具版本：（填）
